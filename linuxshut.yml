@@ -1,0 +1,10 @@
+---
+- name: Shutdown Ubuntu system
+  hosts: linux
+  become: yes
+  gather_facts: false
+
+  tasks:
+    - name: Shut down the machine
+      ansible.builtin.command:
+        cmd: /sbin/shutdown -h now
