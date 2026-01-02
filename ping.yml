@@ -1,6 +1,6 @@
 ---
 - name: Ping hosts from Semaphore
-  hosts: linux
+  hosts: all
   gather_facts: false
 
   tasks:
